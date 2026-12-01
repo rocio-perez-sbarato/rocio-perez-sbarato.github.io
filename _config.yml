@@ -8,7 +8,7 @@
 # Site settings
 title: RPS - Página y blog personal
 description: > # this means to ignore newlines until "baseurl:"
-  Una carta de presentación y una forma de iniciar conversaciones. Creada con jekyll-theme-hackcss
+  Una forma de compartir ideas e iniciar conversaciones. Creada con jekyll-theme-hackcss
 repository: https://github.com/rocio-perez-sbarato/rocio-perez-sbarato.github.io
 baseurl: ""                             
 url: https://rocio-perez-sbarato.github.io/
