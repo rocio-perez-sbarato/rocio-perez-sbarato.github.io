@@ -6,7 +6,7 @@ permalink: cv
 <h1>Currículum Vitae</h1>
 
 <div style="text-align: center;">
-    <a style="margin-bottom: 20px;" class="btn btn-info" href="docs/Perez_Sbarato__Rocío_CV.pdf">CV Apto ATS</a>
+    <a style="margin-bottom: 20px;" class="btn btn-info" href="docs/Perez Sbarato, Rocío_CV.pdf">CV Apto ATS</a>
     <a style="margin-bottom: 20px;" class="btn btn-info" href="https://met.talentia.com/@rocio-perez-sbarato">CV Bonito</a>
     
 </div>
