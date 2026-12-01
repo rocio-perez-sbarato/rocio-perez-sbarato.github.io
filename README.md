@@ -5,9 +5,9 @@ _Una forma de compartir ideas e iniciar conversaciones_
 ## ¿Qué vas a encontrar?
 
 * **Un tablero de ideas**: un registro de mis charlas, artículos, ensayos y proyectos de programación. 
-* **Un pie para iniciar conversaciones**: un medio para contactarme por propuestas laborales y/o de investigación, así como recomendarme a partir de mi CV y experiencia.  
+* **Un pie para iniciar conversaciones**: un medio de contacto por propuestas laborales y/o de investigación, así como acceso a mi CV y experiencia.  
 
-Como pueden ver, es tanto una herramienta para mí como para cualquier persona interesada en mis ideas y/o proyectos. 
+Como pueden ver, es tanto una herramienta para mí como para personas que comparten mis intereses. 
 
 ## Implementación
 
