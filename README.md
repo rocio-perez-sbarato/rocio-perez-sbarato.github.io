@@ -1,27 +1,14 @@
-# jekyll-theme-hackcss
+# Página y blog personal
 
-[Dead simple CSS framework](https://hackcss.egoist.moe/) now with Jekyll.
+_Una forma de compartir ideas e iniciar conversaciones_
 
-Mobile-ready, modern, stylish, simple.
+## ¿Qué vas a encontrar?
 
-## Theme modes
+* Un tablero de ideas: un registro de mis charlas, artículos, ensayos y proyectos de programación. 
+* Un pie para iniciar conversaciones: un medio para contactarme por propuestas laborales y/o de investigación, así como recomendarme a partir de mi CV y experiencia.  
 
-This theme comes in three modes, which could be configured in `_config.yml`.
+Es tanto una herramienta para mí como para cualquier persona interesada en mis ideas y/o proyectos. 
 
-![Markdown](https://raw.githubusercontent.com/wemake-services/jekyll-theme-hackcss/3cbe97b71a56a19eba386dd928e125b71e50c71e/images/markdown.png)
+## Implementación
 
-![Standard](https://raw.githubusercontent.com/wemake-services/jekyll-theme-hackcss/3cbe97b71a56a19eba386dd928e125b71e50c71e/images/standard.png)
-
-![Dark](https://raw.githubusercontent.com/wemake-services/jekyll-theme-hackcss/3cbe97b71a56a19eba386dd928e125b71e50c71e/images/dark.png)
-
-## Installation
-
-Clone this repo. Create your own website. Easy.
-
-## Configuration
-
-See [docs](https://github.com/wemake-services/jekyll-theme-hackcss/blob/gh-pages/docs.md).
-
-## License
-
-GNU PGL 3. See [LICENSE](https://github.com/wemake-services/jekyll-theme-hackcss/blob/3cbe97b71a56a19eba386dd928e125b71e50c71e/LICENSE) for more information.
+Código desarrollado con [jekyll-theme-hackcss](https://github.com/wemake-services/jekyll-theme-hackcss) en modo `dark`. Botón de volver arriba creado con el script [vanilla-back-to-top](https://app.unpkg.com/vanilla-back-to-top@7.2.1).

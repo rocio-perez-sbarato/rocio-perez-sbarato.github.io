@@ -14,7 +14,7 @@ permalink: talks
 
 ## Divulgación de la Ciencia
 <pre>
-    MES/2 (2026). FAMAF - UNC.
+    MES/2. (2026). FAMAF - UNC.
     |__ <a href="https://drive.google.com/file/d/15Zli63JG4YW0D-fxWo1DFmEohiZz7V3w/view?usp=sharing">Slides</a>
     |__ <a href="https://drive.google.com/drive/folders/1RlczgxfodYZ0ix1m965hji70ZR84CcuB?usp=sharing">Bibliografía</a>
     WiDS Córdoba. (2026). MeT, UNC, UCC
