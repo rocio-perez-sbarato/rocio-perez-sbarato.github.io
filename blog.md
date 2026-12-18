@@ -10,9 +10,7 @@ permalink: blog
 <section>
   <h1>Blog</h1>
   <h2>Ensayos, micro-blogs y escritos didácticos</h2>
-
-  <strong>En camino</strong>
-
+  
   <div style="text-align: center;">
     <a style="margin-bottom: 20px;" class="btn btn-primary" href="{{ '/feed.xml' | relative_url }}"> <i class="fa-solid fa-square-rss"> Feed RSS  </i>  </a>
   </div> 
