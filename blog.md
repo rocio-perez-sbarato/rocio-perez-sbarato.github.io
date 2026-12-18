@@ -29,7 +29,7 @@ permalink: blog
 
       <div class="media-body">
         <div class="media-heading">
-          <span>{{ post.date | date_to_string }} &raquo;
+          <span>{{ post.date | date: "%d/%m/%Y" }} &raquo;
             {% if post.external_url %}
               <a href="{{ post.external_url }}" target="_blank" title="{{ project.name }}">
                 {{ post.title }}
