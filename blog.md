@@ -3,6 +3,10 @@ layout: default
 permalink: blog
 ---
 
+<div style="text-align: center;">
+  <img style="margin-top: 20px;" src="images/banner-blog-oscuro.png" alt="Banner de blog personal" width="340" height="150">
+</div>
+
 <section>
   <h1>Blog</h1>
   <h2>Ensayos, micro-blogs y escritos didácticos</h2>
