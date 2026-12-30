@@ -11,7 +11,7 @@ permalink: blog
     <a style="margin-bottom: 20px;" class="btn btn-primary" href="{{ '/feed.xml' | relative_url }}"> <i class="fa-solid fa-square-rss"> Feed RSS  </i>  </a>
   </div> 
 
-  <div style="text-align: center;">
+  <div style="text-align: center; margin-bottom: 24px;">
     <a href="https://notbyai.fyi/es/">
       <img src="{{ '/images/Written-By-Humans-Not-By-AI-Badge-white.svg' | relative_url }}" alt="no escrito con IA">
     </a>
