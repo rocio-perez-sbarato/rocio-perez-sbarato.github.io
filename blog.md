@@ -3,16 +3,18 @@ layout: default
 permalink: blog
 ---
 
-<div style="text-align: center;">
-  <img style="margin-top: 20px;" src="images/banner-blog-oscuro.png" alt="Banner de blog personal" width="340" height="150">
-</div>
-
 <section>
   <h1>Blog</h1>
   <h2>Ensayos, micro-blogs y escritos didácticos</h2>
   
   <div style="text-align: center;">
     <a style="margin-bottom: 20px;" class="btn btn-primary" href="{{ '/feed.xml' | relative_url }}"> <i class="fa-solid fa-square-rss"> Feed RSS  </i>  </a>
+  </div> 
+
+  <div style="text-align: center;">
+    <a href="https://notbyai.fyi/es/">
+      <img src="{{ '/images/Written-By-Humans-Not-By-AI-Badge-white.svg' | relative_url }}" alt="no escrito con IA">
+    </a>
   </div> 
   
   {% for post in site.posts %}
